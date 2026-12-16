@@ -19,3 +19,5 @@
 {"question": "How many main disciplines can students explore within the Faculty of Science at the University of Colombo?", "expected": [["cmb_science_handbook_2025_26_en", 9]]}
 {"question": "What practical components are included in the tourism and hospitality program to give students hands-on operational experience?", "expected": [["mohe_student_loan_guide_en", 159]]}
 {"question": "What employment opportunities are available locally and globally for BBSTHons graduates in the field of Agronomy & Irrigation Technology?", "expected": [["mohe_student_loan_guide_en", 119]]}
+{"question": "குறைந்தபட்ச Z புள்ளிகள் வெளியிடப்பட்ட பின்னர் மேன்முறையீடு செய்வதற்கான கடைசித் திகதி என்ன?", "expected": [["ugc_handbook_sec8_faq_en", 7]]}
+{"question": "අවම Z ලකුණු නිකුත් කිරීමෙන් පසු අභියාචනා යැවීමට ඇති අවසාන දිනය කවදාද?", "expected": [["ugc_handbook_sec8_faq_en", 7]]}
