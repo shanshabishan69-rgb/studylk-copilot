@@ -1,7 +1,7 @@
+# name | direct PDF link   (lines starting with # are ignored)
 
 # --- University admission: Z-score, cut-offs, FAQs (UGC) ---
 ugc_handbook_sec8_faq_en | https://ugc.ac.lk/handbook/pdf/English_Section_8.pdf
-ugc_handbook_sec9_cutoffs_2024_25_en | https://ugc.ac.lk/handbook/pdf/English_Section_9.pdf
 ugc_cutoff_2025_26_en | https://www.ugc.ac.lk/downloads/admissions/cutoff_2026/COP_2025_2026-ENGLISH_Final.pdf
 ugc_cutoff_2024_25_en | https://www.ugc.ac.lk/downloads/admissions/cutoff_2025/COP_2024_2025-ENGLISH_Final.pdf
 ugc_cutoff_2022_en | https://www.ugc.ac.lk/downloads/admissions/cutoff_2022/COP_2021_2022-ENGLISH_AR_FINAL_A4.pdf
@@ -18,57 +18,28 @@ ugc_handbook_sec8_faq_si | https://ugc.ac.lk/handbook/pdf/Sinhala_Section_8.pdf
 ugc_first_instruction_2025_26_si | https://www.ugc.ac.lk/downloads/admissions/student_registration_25_26/First%20Instruction_%202025-2026.pdf
 ugc_admission_notice_2025_26_en | https://www.ugc.ac.lk/downloads/admissions/paperAdvertisement/year2026/EnglishAd-2.pdf
 
-# --- School exams, past papers, results, textbooks, syllabi (MOE / DoE / NIE) ---
-doenets_official_portal | https://www.doenets.lk/
-doenets_exam_results_portal | https://www.doenets.lk/examresults
-doenets_past_papers_portal | https://www.doenets.lk/pastpapers
-doenets_downloads_portal | https://www.doenets.lk/downloads
-doenets_certificate_verification | https://certificate.doenets.lk/
-moe_ethaksalawa_learning_portal | https://e-thaksalawa.moe.gov.lk/
-edupub_school_textbooks_download | http://www.edupub.gov.lk/BooksDownload.php
-moe_grade6_admission_portal | https://g6application.moe.gov.lk/
+# --- NIE teachers' guides ---
 nie_grade10_ict_teachers_guide_en | https://nie.lk/pdffiles/tg/e10tim106.pdf
 nie_grade9_english_teachers_guide_en | https://nie.lk/pdffiles/tg/eGr09TG%20English.pdf
-moe_official_website | https://moe.gov.lk/
-nie_official_website | https://nie.lk/
-nie_syllabus_selection_portal | https://www.nie.lk/selesyll
-nie_tamil_syllabus_portal | https://nie.lk/selesyll3
-nie_teachers_guides_selection | https://www.nie.lk/seletguide
-nie_tamil_teachers_guides | https://www.nie.lk/seletguide2
-nie_tamil_teachers_guides_alt | https://nie.lk/seletguide3
-nie_electronic_books_portal | https://nie.lk/nienbook
-nie_other_learning_materials | https://nie.lk/showom2
-western_province_education_portal | https://wpedu.lk/
-western_province_education_resources | https://wpedu.lk/gateway.php
-north_western_province_education_resources | https://nwpedu.lk/pages/education_resource.php
 
-# --- Scholarships, Mahapola, bursary, student loans (MOHE / UGC / SLIATE / Unis) ---
-mohe_scholarships_portal_en | https://mohe.gov.lk/index.php?option=com_content&view=article&id=47:scoholarships&catid=2&Itemid=101&lang=en
-mohe_ifsls_scheme_en | https://mohe.gov.lk/index.php?option=com_content&view=article&id=345&catid=2&Itemid=101&lang=en
+# --- Scholarships, Mahapola, bursary, student loans ---
 mohe_interest_free_loan_pdf_en | https://www.mohe.gov.lk/images/pdf/INTEREST_FREE_STUDENT_LOAN_SCHEME.pdf
 mohe_student_loan_guide_en | https://studentloans.mohe.gov.lk/loan_application/asset/documents/student_guide_book_english.pdf
 mohe_student_loan_intro_en | https://www.mohe.gov.lk/images/pdf/Introduction.pdf
 mohe_student_loan_overview_si | https://www.mohe.gov.lk/images/pdf/overview_of_studentloans_sin.pdf
 mohe_progress_report_2026_en | https://mohe.gov.lk/images/pdf/cm_english_compressed.pdf
-sliate_mahapola_2026_notice_en | https://www.sliate.ac.lk/news/students/mahapola-scholarship-application-academic-year-2026
 seusl_bursary_scheme_en | https://www.seu.ac.lk/generaladmin/ssw/download/Bursary%20Scolarship%20Scheme.pdf
 mahapola_notice_2026_en | https://esn.ac.lk/sites/default/files/2026-07/Notice.pdf
 sjp_bursary_form_en | https://welfare.sjp.ac.lk/wp-content/uploads/2024/12/bursary-form-english.pdf
 rajarata_bursary_form_en | https://rjt.ac.lk/wp-content/uploads/2024/11/SR-6-docx.pdf
 
-# --- Vocational / NVQ / technical colleges / higher tech ---
-tvec_non_nvq_list_2025_en | https://www.tvec.gov.lk/wp-content/uploads/2025/09/Non_NVQ_Sep_2025.pdf
-tvec_rpl_guide_en | https://www.tvec.gov.lk/wp-content/uploads/2024/01/RPL_English.pdf
+# --- Vocational / technical colleges ---
 dtet_courses_2021_en | https://dtet.gov.lk/wp-content/uploads/2020/12/2021-ENGLISH-3_4-.pdf
-dtet_online_application_portal | https://ism.dtet.gov.lk/OnlineDTET/public/Application
-dtet_portal_dashboard | https://mis.dtet.gov.lk/
-dtet_student_portal | https://mis.dtet.gov.lk/student/public/studentlogin
-sliate_main_portal | https://www.sliate.ac.lk/
-sliate_students_portal | https://www.sliate.ac.lk/news/students
-sliate_student_handbook_en | http://www.sliate.ac.lk/reports/student-handbook
-nifs_undergraduate_research_en | https://www.nifs.ac.lk/study/undergraduate_students
+# TVEC: gives 404 to scripts. Open in your browser, save into data/raw/ with the name shown, then leave commented.
+# tvec_non_nvq_list_2025_en | https://www.tvec.gov.lk/wp-content/uploads/2025/09/Non_NVQ_Sep_2025.pdf
+# tvec_rpl_guide_en | https://www.tvec.gov.lk/wp-content/uploads/2024/01/RPL_English.pdf
 
-# --- More university handbooks ---
+# --- University handbooks ---
 kelaniya_handbook_2023_24_en | https://administration.kln.ac.lk/images/Resources/StudentHandbook/Student_Handbook_2023-2024_EN.pdf
 sjp_student_handbook_en | https://www.sjp.ac.lk/pdf_uploads/Student_Hand_Book_Engilsh.pdf
 cmb_science_handbook_2025_26_en | https://science.cmb.ac.lk/wp-content/uploads/2026/04/Handbook-2025_2026-1.pdf
@@ -76,10 +47,3 @@ cmb_mgmt_handbook_2024_28_en | https://mgmt.cmb.ac.lk/wp-content/uploads/2016/03
 pdn_medicine_handbook_2024_25_en | https://med.pdn.ac.lk/notices/studentnotices/2024-25%20Batch/Handbook%202024-25.pdf
 ousl_social_studies_handbook_2024_25_en | https://ou.ac.lk/wp-content/uploads/2024/11/Student-Handbook-2024-25-DSS.pdf
 ousl_library_handbook_2023_en | https://lib.ou.ac.lk/pdf-preview/library-handbook-2023.pdf
-
-# --- Additional MOE education reforms and school administration ---
-moe_education_reforms_faq | https://edureformfact.moe.gov.lk/faq
-moe_education_reforms_portal | https://edureformfact.moe.gov.lk/
-moe_education_reforms_faq_category | https://edureformfact.moe.gov.lk/faq/category/education-reforms-2026
-moe_teacher_recruitment_portal | https://teacher.moe.gov.lk/vacancy_notice.php
-moe_education_data_management_portal | https://dot.moe.gov.lk/

@@ -1,0 +1,43 @@
+# TAMIL: open each page, find a Tamil PDF, right-click, Copy link address, then add to sources.txt as name_ta
+nie_tamil_syllabus_portal | https://nie.lk/selesyll3
+nie_tamil_teachers_guides_alt | https://nie.lk/seletguide3
+
+# Exams and past papers
+doenets_past_papers_portal | https://www.doenets.lk/pastpapers
+doenets_downloads_portal | https://www.doenets.lk/downloads
+doenets_exam_results_portal | https://www.doenets.lk/examresults
+doenets_certificate_verification | https://certificate.doenets.lk/
+doenets_official_portal | https://www.doenets.lk/
+
+# NIE and Ministry of Education
+nie_syllabus_selection_portal | https://www.nie.lk/selesyll
+nie_teachers_guides_selection | https://www.nie.lk/seletguide
+nie_tamil_teachers_guides | https://www.nie.lk/seletguide2
+nie_electronic_books_portal | https://nie.lk/nienbook
+nie_other_learning_materials | https://nie.lk/showom2
+nie_official_website | https://nie.lk/
+moe_official_website | https://moe.gov.lk/
+moe_ethaksalawa_learning_portal | https://e-thaksalawa.moe.gov.lk/
+edupub_school_textbooks_download | http://www.edupub.gov.lk/BooksDownload.php
+moe_grade6_admission_portal | https://g6application.moe.gov.lk/
+moe_education_reforms_faq | https://edureformfact.moe.gov.lk/faq
+moe_education_reforms_portal | https://edureformfact.moe.gov.lk/
+moe_education_reforms_faq_category | https://edureformfact.moe.gov.lk/faq/category/education-reforms-2026
+moe_teacher_recruitment_portal | https://teacher.moe.gov.lk/vacancy_notice.php
+western_province_education_portal | https://wpedu.lk/
+western_province_education_resources | https://wpedu.lk/gateway.php
+north_western_province_education_resources | https://nwpedu.lk/pages/education_resource.php
+
+# Scholarships and loans
+mohe_scholarships_portal_en | https://mohe.gov.lk/index.php?option=com_content&view=article&id=47:scoholarships&catid=2&Itemid=101&lang=en
+mohe_ifsls_scheme_en | https://mohe.gov.lk/index.php?option=com_content&view=article&id=345&catid=2&Itemid=101&lang=en
+sliate_mahapola_2026_notice_en | https://www.sliate.ac.lk/news/students/mahapola-scholarship-application-academic-year-2026
+
+# Vocational and technical
+dtet_online_application_portal | https://ism.dtet.gov.lk/OnlineDTET/public/Application
+dtet_portal_dashboard | https://mis.dtet.gov.lk/
+dtet_student_portal | https://mis.dtet.gov.lk/student/public/studentlogin
+sliate_main_portal | https://www.sliate.ac.lk/
+sliate_students_portal | https://www.sliate.ac.lk/news/students
+sliate_student_handbook_en | http://www.sliate.ac.lk/reports/student-handbook
+nifs_undergraduate_research_en | https://www.nifs.ac.lk/study/undergraduate_students
