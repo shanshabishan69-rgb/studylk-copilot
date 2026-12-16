@@ -47,3 +47,11 @@ cmb_mgmt_handbook_2024_28_en | https://mgmt.cmb.ac.lk/wp-content/uploads/2016/03
 pdn_medicine_handbook_2024_25_en | https://med.pdn.ac.lk/notices/studentnotices/2024-25%20Batch/Handbook%202024-25.pdf
 ousl_social_studies_handbook_2024_25_en | https://ou.ac.lk/wp-content/uploads/2024/11/Student-Handbook-2024-25-DSS.pdf
 ousl_library_handbook_2023_en | https://lib.ou.ac.lk/pdf-preview/library-handbook-2023.pdf
+nie_grade11_ict_guide_en | https://nie.lk/pdffiles/tg/e11tim149.pdf
+nie_grade7_history_guide_en | https://www.nie.lk/pdffiles/tg/eGr07TG%20History.pdf
+nie_grade8_history_guide_en | https://www.nie.lk/pdffiles/tg/eGr08TG%20History.pdf
+nie_grade11_history_guide_en | https://www.nie.lk/pdffiles/tg/eGr11TG%20History.pdf
+nie_grade10_geography_guide_en | https://www.nie.lk/pdffiles/tg/e10tim114.pdf
+nie_grade8_health_guide_en | https://www.nie.lk/pdffiles/tg/Health_TG_Gr_8_English_new.pdf
+nie_grade10_health_guide_en | https://www.nie.lk/pdffiles/tg/e10tim116.pdf
+nie_grade11_health_guide_en | https://www.nie.lk/pdffiles/tg/e11tim155.pdf
