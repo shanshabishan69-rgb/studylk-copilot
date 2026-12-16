@@ -4,3 +4,8 @@ __pycache__/
 data/raw/
 data/processed/
 *.pyc
+data/clean/
+data/chunks/
+
+data/clean/
+data/chunks/
