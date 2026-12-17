@@ -19,11 +19,11 @@ PDF download → text extraction → cleaning → chunking → multilingual embe
 Python, sentence-transformers (multilingual-e5-small), NumPy, Gemini API, Streamlit
 
 ## Evaluation
-Retrieval Hit@8: 24/27 = 89%
+Retrieval Hit@8: **28/31 (90%)**
 
 This measures whether an expected page is in the top 8 results, not whether the final answer is correct. The set includes one Tamil and one Sinhala question.
 
-The score stayed at 87% after the index grew to 19,244 chunks with the school guides added. The test set has no school-subject questions yet, so adding them is the next step.
+The score stayed at 89% after the index grew to 19,244 chunks with the school guides added. The test set has 31 questions: university admission and handbooks, 4 Grade 7 science questions, and one Tamil and one Sinhala question. The score stayed high after the index grew to 19,244 chunks with school guides for many grades.
 
 I also tried BM25 hybrid search. It scored 17/21 against 18/21 for vector search on the earlier question set, so I kept vector search.
 

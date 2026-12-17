@@ -25,3 +25,7 @@
 {"question": "What do Grade 7 science students learn about soil particles and soil types?", "expected": [["nie_grade7_science_2016_e7tim169_en", 54]]}
 {"question": "What do Grade 7 science students learn about the layers of the atmosphere?", "expected": [["nie_grade7_science_2016_e7tim169_en", 52]]}
 {"question": "What do Grade 7 science students learn about rocks and the rock cycle?", "expected": [["nie_grade7_science_2016_e7tim169_en", 55]]}
+{"question": "What do Grade 7 science students learn about thermal energy, conduction and convection?", "expected": [["nie_grade7_science_2016_e7tim169_en", 47]]}
+{"question": "What do Grade 7 science students learn about soil particles and soil types?", "expected": [["nie_grade7_science_2016_e7tim169_en", 54]]}
+{"question": "What do Grade 7 science students learn about the layers of the atmosphere?", "expected": [["nie_grade7_science_2016_e7tim169_en", 52]]}
+{"question": "What do Grade 7 science students learn about rocks and the rock cycle?", "expected": [["nie_grade7_science_2016_e7tim169_en", 55]]}
