@@ -19,7 +19,7 @@ PDF download → text extraction → cleaning → chunking → multilingual embe
 Python, sentence-transformers (multilingual-e5-small), NumPy, Gemini API, Streamlit
 
 ## Evaluation
-Retrieval Hit@8: **20/23 (87%)**
+Retrieval Hit@8: 24/27 = 89%
 
 This measures whether an expected page is in the top 8 results, not whether the final answer is correct. The set includes one Tamil and one Sinhala question.
 
