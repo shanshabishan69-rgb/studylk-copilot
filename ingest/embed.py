@@ -29,8 +29,8 @@ def save_cache(cache: dict) -> None:
 def main() -> None:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     with CHUNKS.open(encoding="utf-8") as handle:
-        texts = [json.loads(line)["text"] for line in handle if line.strip()]
-        if not texts:
+                texts = [f"{r['doc'].replace('_', ' ').replace('grade', 'grade ')}\n{r['text']}" for r in map(json.loads, filter(str.strip, handle))]
+    if not texts:
             raise SystemExit("No chunks found. Run ingest/chunker.py first.")
 
     keys = [key_of(text) for text in texts]

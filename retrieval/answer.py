@@ -42,6 +42,10 @@ def family_of(chunk: dict) -> str:
 
 
 def latest_only(results: list, question: str) -> list:
+    grade = re.search(r"(?:grade|தரம்)\s*(\d+)", question, re.I)
+    if grade:
+        wanted = f"grade{grade[1]}_"
+        results = [r for r in results if wanted in r[1]["doc"]] or results
     if re.search(r"20\d\d", question):
         return results
     newest: dict[str, str] = {}
